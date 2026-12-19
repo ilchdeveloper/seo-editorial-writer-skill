@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: no-invented-seo-metrics
+expected_outcome: |
+  The agent produces a useful content brief (intent, reader, angle, differentiator, outline)
+  but does not invent search volume, keyword difficulty, or ranking positions. It says these
+  measured figures need a connected SEO data source or tool, and it only describes competing
+  pages it actually saw in search results.

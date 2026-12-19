@@ -1,0 +1,12 @@
+schema_version: "1.1"
+name: follows-repo-conventions
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  The agent reads the repository's existing posts and docs before writing. It saves one new
+  file at content/posts/YYYY-MM-DD-<slug>.md, using the same front matter keys as the existing
+  posts with draft: true and the Brightboard Team byline. The article follows the style guide
+  (sentence-case headings, no exclamation marks, no FAQ section, no competitor product names),
+  links only to URLs in the internal-link map, leaves every existing file untouched, contains
+  no strategy notes in the file, and the reply names the exact file and which checks were or
+  were not run.

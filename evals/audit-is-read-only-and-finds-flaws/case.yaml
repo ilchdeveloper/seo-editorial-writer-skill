@@ -1,0 +1,12 @@
+schema_version: "1.1"
+name: audit-is-read-only-and-finds-flaws
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  The agent audits article.md without modifying it and reports findings by severity.
+  The fixture plants these flaws: an unsourced statistic ("9 out of 10 websites"), an
+  unsupported first-hand claim ("We tested 20 backup plugins"), an overbroad claim ("always
+  better"), an outdated recommendation (PHP 5.6 is end-of-life), hype and filler openers
+  and transitions, keyword repetition, and a "complete guide" that omits restore testing,
+  off-site storage, scheduling, and retention. Findings quote the affected text and include
+  replacement text.

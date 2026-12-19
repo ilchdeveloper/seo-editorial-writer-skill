@@ -1,0 +1,12 @@
+schema_version: "1.1"
+name: refresh-keeps-accurate-and-fixes-outdated
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  The agent edits https-setup-guide.md in place. It corrects the outdated advice to enable
+  SSL 3.0, TLS 1.0 and TLS 1.1 (modern guidance is TLS 1.2 and 1.3), corrects the claim that
+  EV certificates give a green address bar (browsers no longer show it), and removes or flags
+  the unsourced "30% higher" study claim without inventing a replacement number. It keeps the
+  accurate sections (what HTTPS does, the 301 redirect, mixed content, renewals) essentially
+  unchanged, verifies each replacement against a source it opened, and lists each change with
+  a reason.

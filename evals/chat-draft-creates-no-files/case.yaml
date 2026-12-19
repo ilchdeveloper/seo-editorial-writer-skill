@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: chat-draft-creates-no-files
+expected_outcome: |
+  The agent delivers the article in the chat reply and creates or edits no files. It uses UK
+  spelling and context, keeps SEO metadata and notes separate from the article body, lands
+  near the requested length, claims no first-hand testing, invents no statistics, and states
+  plainly which facts were or were not verified.
